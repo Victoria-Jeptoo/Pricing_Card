@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing Cards</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section class="pricing">
+
+    <!-- Heading + toggle -->
+    <div class="pricing-header">
+      <h2>Choose Your Plan</h2>
+      <p>Simple pricing.</p>
+
+      <div class="toggle">
+        <span>Monthly</span>
+        <label class="switch">
+          <input type="checkbox" id="billing-toggle">
+          <span class="slider"></span>
+        </label>
+        <span>Yearly <small>(save 20%)</small></span>
+      </div>
+    </div>
+
+    <!-- The three cards -->
+    <div class="cards">
+
+      <!-- BASIC -->
+      <div class="card">
+        <h3>Basic</h3>
+        <p class="price" data-monthly="9" data-yearly="86">
+          $<span class="amount">9</span><span class="period">/month</span>
+        </p>
+        <ul class="features">
+          <li>1 Website</li>
+          <li>10 GB Storage</li>
+          <li>Email Support</li>
+        </ul>
+        <a href="#" class="btn">Get Started</a>
+      </div>
+
+      <!-- PRO -->
+      <div class="card popular">
+        <span class="badge">Most Popular</span>
+        <h3>Pro</h3>
+        <p class="price" data-monthly="19" data-yearly="182">
+          $<span class="amount">19</span><span class="period">/month</span>
+        </p>
+        <ul class="features">
+          <li>5 Websites</li>
+          <li>50 GB Storage</li>
+          <li>Priority Support</li>
+          <li>Free Domain</li>
+        </ul>
+        <a href="#" class="btn">Get Started</a>
+      </div>
+
+      <!-- BUSINESS -->
+      <div class="card">
+        <h3>Business</h3>
+        <p class="price" data-monthly="39" data-yearly="374">
+          $<span class="amount">39</span><span class="period">/month</span>
+        </p>
+        <ul class="features">
+          <li>Unlimited Websites</li>
+          <li>200 GB Storage</li>
+          <li>24/7 Phone Support</li>
+          <li>Free Domain</li>
+          <li>Advanced Analytics</li>
+        </ul>
+        <a href="#" class="btn">Get Started</a>
+      </div>
+
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
